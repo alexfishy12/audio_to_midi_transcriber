@@ -121,10 +121,9 @@ Alexander J. Fisher
   - **LinkedIn**: https://www.linkedin.com/in/alexjfisher
 
 Kevin Parra-Olmedo
-  - **Email**: parraolk@kean.edu
   - **LinkedIn**: https://www.linkedin.com/in/kevin-parra-5823401b8
 
 ## Acknowledgments
-We would like to thank Kuan Huang, Ph.D. (khuang@kean.edu) who advised us during our Independent Study for this project.
+We would like to thank Kuan Huang, Ph.D. who advised us during our Independent Study for this project.
 
 ---
